@@ -1,0 +1,108 @@
+ACTOR EnvironmentSparkEmitter 17648
+{
+    Radius 16
+    Height 16
+    +NOGRAVITY
+    +NOINTERACTION
+    +NOCLIP
+    +NOSECTOR
+    +INVISIBLE
+
+    States
+    {
+    Spawn:
+        PBSH B 1
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+		PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+		PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+		PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+		PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+		PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+		PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 0 A_SpawnItemEx("EnvSpark", 0, 0, 0, 0, 0, 0, 0, 0, 0)
+        PBSH B 100
+        Loop
+    }
+}
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ACTOR EnvironmentFireSparkLineEmitter 17649
+{
+    Radius 16
+    Height 16
+    +NOGRAVITY
+    +NOINTERACTION
+    +NOCLIP
+    +NOSECTOR
+    +NOBLOCKMAP
+    +INVISIBLE
+
+    States
+    {
+    Spawn:
+        PBSH B 0
+
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  2400,   0, 10, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  2200, -20, 26, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  2000,  24, 40, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  1800, -18, 18, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  1600,  16, 34, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  1400, -22, 24, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  1200,  20, 42, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  1000, -14, 20, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",   800,  18, 36, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",   600, -16, 16, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",   400,  15, 30, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",   200, -12, 22, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",     0,  10, 28, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  -200, -12, 22, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  -400,  15, 30, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  -600, -16, 16, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark",  -800,  18, 36, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark", -1000, -14, 20, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark", -1200,  20, 42, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark", -1400, -22, 24, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark", -1600,  16, 34, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark", -1800, -18, 18, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark", -2000,  24, 40, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark", -2200, -20, 26, 0,0,0, 180, 4, 0)
+        PBSH B 0 A_SpawnItemEx("EnvFireLineSpark", -2400,   0, 10, 0,0,0, 180, 4, 0)
+
+        PBSH B 5
+        Loop
+    }
+}

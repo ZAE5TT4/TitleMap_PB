@@ -1,0 +1,5 @@
+hardwareshader postprocess screen
+{
+    Name "PBTitleMenuFX"
+    Shader "shaders/titlemap_material.fp" 330
+}

@@ -1,0 +1,12 @@
+
+Map TITLEMAP lookup "TITLEMAP"
+{
+	next = "map01"
+	music = "music/TitleMapPB.ogg"
+	sky1 = "BLC01"
+}
+
+GameInfo
+{
+    AddEventHandlers = "PBTitleMapShakeHandler"
+}

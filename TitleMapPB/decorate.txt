@@ -1,0 +1,2 @@
+
+#include "decorate/spawn_effects.txt"

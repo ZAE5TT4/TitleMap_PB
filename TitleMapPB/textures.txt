@@ -1,0 +1,5 @@
+Graphic M_DOOMPB, 450, 220
+{
+   XScale 1.5
+   YScale 1.5
+}
